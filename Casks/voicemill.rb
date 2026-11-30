@@ -28,8 +28,8 @@ cask "voicemill" do
 
   uninstall quit: "io.github.fidpa.voicemill"
 
-  # Only what belongs to the app alone: cache, log, settings and the models of Hugging Face it
-  # shares with a clone of the repo
+  # Only what belongs to the app alone; cache, log, settings and the models of Hugging Face it
+  # shares with a clone of the repo, so they stay
   zap trash: "~/Library/Preferences/io.github.fidpa.voicemill.plist"
 
   caveats <<~EOS
