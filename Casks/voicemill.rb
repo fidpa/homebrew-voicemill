@@ -8,8 +8,8 @@
 # release with a DMG, version and sha256 are placeholders.
 
 cask "voicemill" do
-  version "0.4.0"
-  sha256 "576569308fdb7f78a9f52e712cde9611f51ffcac20bc85900466933589e41552"
+  version "0.5.0"
+  sha256 "46f0161d2cc57e010b205d422c21313f5d9c89f6f358f2d2a0bb2d75307378ac"
 
   url "https://github.com/fidpa/voicemill/releases/download/v#{version}/voicemill-#{version}.dmg"
   name "voicemill"
